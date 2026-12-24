@@ -1,3 +1,0 @@
-{ "name": "LBZ", "short_name": "LBZ", "display": "standalone",
-  "background_color": "#ffffff", "theme_color": "#06213f",
-  "icons": [ { "src": "lbz-icon-256.png", "sizes": "256x256", "type": "image/png" } ] }
